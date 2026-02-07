@@ -2,6 +2,10 @@
 
 This repository contains C++ quiz solutions and exercises from Object-Oriented Programming course at GTU (2024).
 
+## 📄 Quiz Questions
+
+All quiz questions are available in [`2024_quizes.pdf`](2024_quizes.pdf).
+
 ## Contents
 
 - **Quiz 1-11**: Various C++ programming exercises covering:
