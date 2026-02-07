@@ -27,7 +27,7 @@ class Computer{
         void setCPU1(float c){cpu1.setClockSpeed(c);}
         void setCPU2(float c){cpu2.setClockSpeed(c);}
         void setCoresCPU1(int c){cpu1.setCores(c);}
-        void setCoresCPU2(int c){cpu2.setCoewa(c);}
+        void setCoresCPU2(int c){cpu2.setCores(c);}
 
         int getTotalMemSoFar();
         int getTotalCoresSoFar();
