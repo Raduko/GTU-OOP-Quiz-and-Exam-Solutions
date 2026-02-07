@@ -9,9 +9,9 @@ This repository is organized into separate branches for different academic years
 ### Branches:
 
 - **`2024-quizzes`** - Quiz solutions from 2024
-- **`2025-quizzes`** - Quiz solutions from 2025 (coming soon)
-- **`midterm-exams`** - Midterm exam solutions (coming soon)
-- **`final-exams`** - Final exam solutions (coming soon)
+- **`2025-quizzes`** - Quiz solutions from 2025
+- **`midterm-exams`** - Midterm exam solutions 
+- **`final-exams`** - Final exam solutions 
 
 ## 🔀 How to Navigate
 
