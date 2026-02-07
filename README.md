@@ -1,46 +1,60 @@
-# GTU OOP 2024 Quizzes
+# GTU OOP Quiz and Exam Solutions
 
-This repository contains C++ quiz solutions and exercises from Object-Oriented Programming course at GTU (2024).
+This repository contains C++ solutions for quizzes and exams from the Object-Oriented Programming course at GTU.
 
-## 📄 Quiz Questions
+## � Repository Structure
 
-All quiz questions are available in [`2024_quizes.pdf`](2024_quizes.pdf).
+This repository is organized into separate branches for different academic years and exam types:
 
-## Contents
+### Branches:
 
-- **Quiz 1-11**: Various C++ programming exercises covering:
-  - String operations
-  - Class design and implementation
-  - Operator overloading
-  - Exception handling
-  - Smart pointers
-  - Templates
-  - Inheritance and polymorphism
-  - STL containers (vector, list, forward_list)
-  - Memory management
+- **`2024-quizzes`** - Quiz solutions from 2024
+- **`2025-quizzes`** - Quiz solutions from 2025 (coming soon)
+- **`midterm-exams`** - Midterm exam solutions (coming soon)
+- **`final-exams`** - Final exam solutions (coming soon)
 
-## Files
+## 🔀 How to Navigate
 
-- `1-quiz.cpp` - String comparison operations
-- `2-quiz.cpp` - Array sorting check function
-- `3-quiz-header.h` & `3-quiz-implemantation.cpp` - Computer class with CPU and Memory components
-- `4-quiz-header.h` - 2D Matrix class with operator overloading
-- `5-quiz.h` & `5-quizPartB.h` - Person and Student classes with namespace
-- `6-quiz.cpp` - Container, Stack, and Queue implementations
-- `7-quiz.cpp` - Template-based Shape container
-- `8-quiz.cpp` - Generic container search function
-- `9-quiz.cpp` - Set class with smart pointers
-- `10-quiz.cpp` - Time class with validation
-- `11-quiz.cpp` - GTUString class implementation
+To view solutions for a specific year or exam type, switch to the corresponding branch:
 
-## Compilation
+```bash
+# View 2024 quiz solutions
+git checkout 2024-quizzes
 
-These files can be compiled using any C++ compiler supporting C++11 or later:
+# View 2025 quiz solutions
+git checkout 2025-quizzes
+
+# View midterm exam solutions
+git checkout midterm-exams
+
+# View final exam solutions
+git checkout final-exams
+```
+
+## 📖 Topics Covered
+
+The solutions in this repository cover various C++ and OOP concepts including:
+
+- String operations and manipulation
+- Class design and implementation
+- Operator overloading
+- Exception handling
+- Smart pointers (unique_ptr, shared_ptr)
+- Templates and generic programming
+- Inheritance and polymorphism
+- STL containers (vector, list, forward_list)
+- Memory management
+- Move semantics
+- RAII principles
+
+## 🛠️ Compilation
+
+Most files can be compiled using any C++ compiler supporting C++11 or later:
 
 ```bash
 g++ -std=c++11 <filename>.cpp -o <output>
 ```
 
-## License
+## 📄 License
 
-Educational purposes only.
+Educational purposes only. These solutions are provided for learning and reference.
