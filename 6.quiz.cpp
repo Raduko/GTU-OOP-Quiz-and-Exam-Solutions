@@ -9,7 +9,7 @@ class Money{
         Money() : tam(0), partial(0){}
         int getTam()const{return tam;}
         int getPartial()const{return partial;}
-        void setTam(int a){ tam = a };
+        void setTam(int a){ tam = a; };
         void setPartial(int b){ partial = b; }
         virtual void print()const = 0;
         virtual ~Money(){}

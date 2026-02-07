@@ -6,7 +6,7 @@ using namespace std;
 void Point::setX(double a){x = a;}
 void Point::setY(double b){y = b;}
 double Point::getX()const{return x;}
-double Point::getY()const{return Y;}
+double Point::getY()const{return y;}
 
 Point& Point::operator=(const Point& rhs){
     if(this != &rhs){

@@ -56,7 +56,7 @@ class Set{
                     return;
                 }
             }
-            throw(class_error("that element not found in set!"));
+            throw(error_class("that element not found in set!"));
         }
         bool isMember(T e){
             for(auto it = data.begin(); it!= data.end(); it++ ){
